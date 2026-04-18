@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects | Soumit</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Kalam:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css?v=3">
+</head>
+<body class="section-yellow">
+    <main class="page-container" style="max-width:1400px;">
+        <h2 class="heading-kalam section-heading" style="text-align:center; font-size:4rem; margin-bottom:4rem; color:var(--text-black);">My Key Projects</h2>
+        
+        <div class="projects-grid" style="display:grid; grid-template-columns: repeat(auto-fit, minmax(400px, 1fr)); gap:3rem;">
+            
+            <!-- Project 1 -->
+            <div class="project-card" style="background:var(--bg-cream); border-radius:20px; padding:2.5rem; box-shadow: 0 10px 40px rgba(0,0,0,0.1); border-top: 8px solid var(--accent-orange);">
+                <h3 style="font-size:2rem; margin-bottom:1rem; font-family:var(--font-casual);">Movie Recommendation System</h3>
+                <p style="color: rgba(0,0,0,0.8); font-size:1.1rem; margin-bottom:1.5rem;">
+                    An AI-based backend architecture designed to analyze massive user preference arrays and viewing history vectors. It utilizes collaborative filtering to suggest highly relevant movies securely and efficiently to end-users.
+                </p>
+                <div class="tech-stack-pills" style="margin-bottom:2rem;">
+                    <span class="black-pill">Python</span>
+                    <span class="black-pill">Machine Learning</span>
+                    <span class="black-pill">Pandas</span>
+                    <span class="black-pill">Numpy</span>
+                </div>
+                <div style="display:flex; gap:1rem;">
+                    <a class="btn-pill" style="background:var(--bg-black); color:white; border-radius:50px; padding:0.5rem 1.5rem;">Details</a>
+                    <a class="btn-pill" style="background:transparent; border: 2px solid var(--bg-black);"><i class="fa-brands fa-github"></i> Source Code</a>
+                </div>
+            </div>
+
+            <!-- Project 2 -->
+            <div class="project-card" style="background:var(--bg-cream); border-radius:20px; padding:2.5rem; box-shadow: 0 10px 40px rgba(0,0,0,0.1); border-top: 8px solid var(--bg-green);">
+                <h3 style="font-size:2rem; margin-bottom:1rem; font-family:var(--font-casual);">Sentiment Analysis Web App</h3>
+                <p style="color: rgba(0,0,0,0.8); font-size:1.1rem; margin-bottom:1.5rem;">
+                    A responsive web application effectively utilizing Natural Language Processing (NLP) models to detect emotional tone (positive, negative, neutral) from raw text inputs in real-time. Connected to a HuggingFace inference API.
+                </p>
+                <div class="tech-stack-pills" style="margin-bottom:2rem;">
+                    <span class="black-pill">Python</span>
+                    <span class="black-pill">NLP</span>
+                    <span class="black-pill">HTML/CSS/JS</span>
+                    <span class="black-pill">HuggingFace API</span>
+                </div>
+                <div style="display:flex; gap:1rem;">
+                    <a class="btn-pill" style="background:var(--bg-black); color:white; border-radius:50px; padding:0.5rem 1.5rem;">Details</a>
+                    <a class="btn-pill" style="background:transparent; border: 2px solid var(--bg-black);"><i class="fa-brands fa-github"></i> Source Code</a>
+                </div>
+            </div>
+            
+            <!-- Project 3 -->
+            <div class="project-card" style="background:var(--bg-cream); border-radius:20px; padding:2.5rem; box-shadow: 0 10px 40px rgba(0,0,0,0.1); border-top: 8px solid #3b82f6;">
+                <h3 style="font-size:2rem; margin-bottom:1rem; font-family:var(--font-casual);">Fake News Detection App</h3>
+                <p style="color: rgba(0,0,0,0.8); font-size:1.1rem; margin-bottom:1.5rem;">
+                    A fact-checking system leveraging LLMs and logic constraints to evaluate credibility, identify logical inconsistencies, and flag potential exaggerations in news snippets, offering structured, confidence-scored output.
+                </p>
+                <div class="tech-stack-pills" style="margin-bottom:2rem;">
+                    <span class="black-pill">FastAPI</span>
+                    <span class="black-pill">React</span>
+                    <span class="black-pill">LLM Prompting</span>
+                </div>
+                <div style="display:flex; gap:1rem;">
+                    <a class="btn-pill" style="background:var(--bg-black); color:white; border-radius:50px; padding:0.5rem 1.5rem;">Details</a>
+                    <a class="btn-pill" style="background:transparent; border: 2px solid var(--bg-black);"><i class="fa-brands fa-github"></i> Source Code</a>
+                </div>
+            </div>
+
+        </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
